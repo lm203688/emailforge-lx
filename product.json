@@ -1,0 +1,123 @@
+{
+  "name": "EmailForge",
+  "shortName": "EmailForge",
+  "tagline": "Email Template Editor — responsive HTML email blocks, built locally",
+  "description": "Drag and drop content blocks (header, hero, CTA, body, footer, divider, image, social) into a responsive HTML email template, tweak colours and spacing, preview it on desktop and mobile widths, and export paste-ready HTML that works in Outlook, Gmail, and Apple Mail. Local-first: everything stays on your device. No servers, no accounts, no telemetry. Pro is a one-time $29.",
+  "theme": "#4f46e5",
+  "category": "Productivity",
+  "price": 29,
+  "currency": "USD",
+  "platforms": [
+    "PWA",
+    "Microsoft Store"
+  ],
+  "iconShape": "email",
+  "free": {
+    "text": "Build and export up to 3 email templates per month with the core block editor (8+ block types, property panel, desktop and mobile preview, 5 self-built starter templates)",
+    "aiLimit": "3 template exports per month"
+  },
+  "pro": {
+    "text": "Everything in Free with unlimited templates and exports, project favourites, theme and brand kits (5+ colour and font presets), a 98-combination email client compatibility checklist, and optional AI template generation with your own key",
+    "price": "$29 once"
+  },
+  "features": [
+    "Drag-and-drop block editor with 8+ blocks: header, hero, CTA, body, footer, divider, image, social",
+    "Property panel for colours, spacing, font size, and links — changes apply instantly",
+    "Responsive preview at desktop and mobile widths",
+    "Export paste-ready HTML with inline styles (table-based for Outlook) or the full template JSON",
+    "5 self-built starter templates — not copied from Stripo, BEE, or Topol",
+    "Project favourites and theme/brand kits with 5+ colour and font presets (Pro)",
+    "98-combination email client compatibility checklist (Pro)",
+    "Optional AI template generation with your own Gemini key (Pro)",
+    "All data stays on your device (IndexedDB, offline first)",
+    "Installable PWA (Windows, macOS, Linux, Android, iOS browsers)"
+  ],
+  "facts": [
+    {
+      "label": "Input",
+      "value": "Your own content, typed or pasted; no scraping of competitor templates"
+    },
+    {
+      "label": "Output",
+      "value": "HTML email code you paste into your own mail client; the app never sends or schedules email"
+    },
+    {
+      "label": "Compatibility",
+      "value": "Table-based inline styles for Outlook, Gmail, and Apple Mail; a 98-combination compatibility checklist (Pro)"
+    },
+    {
+      "label": "Price",
+      "value": "$29 one-time (Pro); Free tier with 3 template exports per month"
+    },
+    {
+      "label": "Privacy",
+      "value": "No servers, no accounts, no telemetry"
+    }
+  ],
+  "comparison": {
+    "title": "EmailForge vs subscription email editors",
+    "headers": [
+      "EmailForge",
+      "Subscription editors"
+    ],
+    "rows": [
+      [
+        "$29 once",
+        "$15-45/month"
+      ],
+      [
+        "Unlimited exports (Pro)",
+        "Hard monthly export limits"
+      ],
+      [
+        "100% on-device",
+        "Cloud account required"
+      ]
+    ]
+  },
+  "faq": [
+    {
+      "q": "Does EmailForge send email?",
+      "a": "No. EmailForge is an editor only. It produces HTML email code that you copy into your own mail client. It never sends, schedules, or bulk-mails anything, and it is not an email sender under anti-spam laws."
+    },
+    {
+      "q": "Are the templates copied from other tools?",
+      "a": "No. Every block and starter template in EmailForge is built in-house. We do not reuse, resell, or copy templates from Stripo, BEE, Topol, or any other editor."
+    },
+    {
+      "q": "Where is my data stored?",
+      "a": "On your device in IndexedDB. Nothing is uploaded to us, and the app works offline."
+    },
+    {
+      "q": "Will my email look right in Outlook?",
+      "a": "EmailForge exports table-based HTML with inline styles, the layout technique Outlook requires, and uses font stacks that fall back cleanly in Gmail and Apple Mail. Rendering can still differ slightly across clients, so the Pro compatibility checklist helps you review common combinations before you send."
+    },
+    {
+      "q": "Is there a free version?",
+      "a": "Yes - you can build and export up to 3 templates per month with the core editor and 5 starter templates. Pro unlocks unlimited templates and exports, project favourites, theme and brand kits, the compatibility checklist, and optional AI generation."
+    },
+    {
+      "q": "How much is Pro?",
+      "a": "$29 one-time, no subscription."
+    }
+  ],
+  "differentiator": "One-time price + unlimited exports (Pro) + a fully on-device editor with self-built templates.",
+  "keywords": [
+    "email template",
+    "email template editor",
+    "html email",
+    "responsive email",
+    "email builder",
+    "drag and drop email",
+    "outlook compatible",
+    "gmail compatible",
+    "apple mail compatible",
+    "local",
+    "offline",
+    "privacy"
+  ],
+  "jsonldType": "SoftwareApplication",
+  "social": "EmailForge: Email Template Editor — responsive HTML email blocks built locally, $29 once.",
+  "ai": "Google Gemini (bring your own key, optional)",
+  "crossLinks": []
+}
