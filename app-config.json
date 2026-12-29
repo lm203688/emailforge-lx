@@ -1,0 +1,109 @@
+{
+  "name": "EmailForge",
+  "modules": [
+    "db",
+    "gemini-extract",
+    "settings",
+    "emailforge",
+    "pro"
+  ],
+  "primaryTab": "emailforge",
+  "modulesCfg": {
+    "db": {
+      "name": "emailforge",
+      "version": 1,
+      "stores": [
+        {
+          "name": "templates",
+          "keyPath": "id",
+          "indexes": [
+            {
+              "name": "updatedAt",
+              "keyPath": "updatedAt"
+            }
+          ]
+        },
+        {
+          "name": "brands",
+          "keyPath": "id"
+        }
+      ]
+    },
+    "settings": {
+      "storageKey": "emailforge_ai_key",
+      "providers": [
+        {
+          "id": "gemini",
+          "label": "Gemini",
+          "supported": true
+        },
+        {
+          "id": "openai",
+          "label": "OpenAI",
+          "supported": false
+        },
+        {
+          "id": "anthropic",
+          "label": "Anthropic",
+          "supported": false
+        }
+      ]
+    },
+    "emailforge": {
+      "freeExportLimit": 3,
+      "clients": [
+        {
+          "id": "outlook",
+          "label": "Outlook"
+        },
+        {
+          "id": "gmail",
+          "label": "Gmail"
+        },
+        {
+          "id": "applemail",
+          "label": "Apple Mail"
+        }
+      ],
+      "compatibility": [
+        { "id": "outlook-desktop", "label": "Outlook (Windows desktop)" },
+        { "id": "outlook-mac", "label": "Outlook (macOS)" },
+        { "id": "outlook-web", "label": "Outlook (web)" },
+        { "id": "gmail-web", "label": "Gmail (web)" },
+        { "id": "gmail-mobile", "label": "Gmail (iOS/Android app)" },
+        { "id": "applemail", "label": "Apple Mail (macOS/iOS)" },
+        { "id": "yahoo", "label": "Yahoo Mail (web)" },
+        { "id": "outlook-mobile", "label": "Outlook (iOS/Android app)" },
+        { "id": "aol", "label": "AOL (web)" },
+        { "id": "gmail-apple", "label": "Gmail (Apple Mail import)" },
+        { "id": "proton", "label": "Proton Mail (web)" },
+        { "id": "zoho", "label": "Zoho Mail (web)" },
+        { "id": "gmx", "label": "GMX (web)" },
+        { "id": "web-de", "label": "web.de (web)" }
+      ]
+    }
+  },
+  "ai": {
+    "required": [
+      "name",
+      "blocks"
+    ],
+    "prompt": "You are EmailForge. Design a responsive HTML email template from the user's description. Use only the blocks and properties the user describes. Each block must have a type from this list: header, hero, cta, body, footer, divider, image, social. Each block may have props such as text, heading, buttonLabel, buttonUrl, color, bgColor, padding, fontSize, align, imageUrl. Do not invent companies, links, or content the user did not provide. Respond with JSON only: {\"name\":\"short template name\",\"blocks\":[{\"type\":\"header\",\"props\":{...}}, ...]}. Return JSON only.",
+    "mock": {
+      "name": "Offline preview only",
+      "blocks": [
+        { "type": "header", "props": { "heading": "Offline preview only", "text": "Add your Gemini key in Settings to generate a template.", "align": "center" } },
+        { "type": "body", "props": { "text": "This is a placeholder block.", "align": "left" } }
+      ]
+    }
+  },
+  "vendorFsrs": false,
+  "vendorPdfjs": false,
+  "buyoutLink": "",
+  "proKey": "emailforge",
+  "proPrice": "29",
+  "about": {
+    "name": "EmailForge",
+    "body": "<p>EmailForge is a local-first email template editor. You drag and drop content blocks into a template, tweak colours and spacing, preview it at desktop and mobile widths, and export paste-ready HTML for Outlook, Gmail, or Apple Mail. All data stays on your device. No accounts, no servers, no telemetry.</p><h3>What it is not</h3><p>EmailForge does not send, schedule, or bulk-mail email. It is an editor only: it produces HTML email code that you paste into your own mail client, so it is not an email sender under anti-spam laws such as CAN-SPAM. It also does not copy or resell templates from other editors &mdash; every block and starter template is built in-house.</p><h3>AI</h3><p>AI features use a bring-your-own-key model: requests go directly from your browser to the provider you configure (Gemini in v1). We are not in the middle, we do not store your key, and your key is held only for the session. AI is optional &mdash; the editor is fully functional without it.</p><h3>Limits</h3><p>The free tier includes 3 template exports per month with the core block editor and 5 starter templates. Pro is a one-time payment that unlocks unlimited templates and exports, project favourites, theme and brand kits, the compatibility checklist, and optional AI template generation.</p>"
+  }
+}
